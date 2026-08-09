@@ -6,10 +6,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="module" href="./main.js">
     <title>Rock Paper Scissors</title>
-    <script src="main.js"></script>
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="main.js"></script>
 </head>
 
 <body>
+    
+    <h1>Round 1</h1>
+
+    <div id="main-container">
+        
+        <div id="human-side" class="side">
+            <h2>Human</h2>
+            <img id="human-image" class="image" src="images/question_mark.jpg" alt="">
+            <div id="choices-container">
+                <button id="rock" class="choice">Rock</button>
+                <button id="paper" class="choice">Paper</button>
+                <button id="scissors" class="choice">Scissors</button>
+            </div>
+            <h3 id="human-score">Score: 0</h3>
+        </div>
+        
+        <div id="computer-side" class="side">
+            <h2>Computer</h2>
+            <img id="computer-image" class="image" src="images/question_mark.jpg" alt="">
+            <div id="choices-spacer"></div>
+            <h3 id="computer-score">Score: </h3>
+        </div>
+
+    </div>
+        
 </body>
 
 </html>
